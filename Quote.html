@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2 id="quote">Click the button for a quote!</h2>
+  <button onclick="newQuote()">New Quote</button>
+
+  <script>
+    const quotes = [
+      "Believe in yourself!",
+      "Stay positive, work hard.",
+      "Never give up.",
+      "Dream big!"
+    ];
+
+    function newQuote() {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      document.getElementById("quote").innerText = quotes[randomIndex];
+    }
+  </script>
+</body>
+</html>
